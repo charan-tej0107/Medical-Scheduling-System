@@ -153,7 +153,7 @@ Medical-Scheduling-System/
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/medical-scheduling-system.git
+https://github.com/charan-tej0107/Medical-Scheduling-System
 ```
 
 ```bash
