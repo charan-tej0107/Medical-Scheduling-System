@@ -274,95 +274,123 @@ http://127.0.0.1:5000
 
 # 📷 Screenshots
 
-## Login Page
+## 🔐 Login Page
+
+The login page provides secure authentication for Admin, Doctor, and Patient users.
 
 ![Login Page](screenshots/login.png)
 
 ---
 
-## Admin Dashboard
+## 📊 Admin Dashboard
+
+The Admin Dashboard provides an overview of doctors, patients, appointments, and pending leave requests.
 
 ![Admin Dashboard](screenshots/admin_dashboard.png)
 
 ---
 
-## Doctor Dashboard
+## 👨‍⚕️ Doctor Dashboard
+
+The Doctor Dashboard allows doctors to view their schedules, appointments, and leave requests.
 
 ![Doctor Dashboard](screenshots/doctor_dashboard.png)
 
 ---
 
-## Patient Dashboard
+## 👤 Patient Dashboard
+
+Patients can book appointments, view their appointments, and access hospital services.
 
 ![Patient Dashboard](screenshots/patient_dashboard.png)
 
 ---
 
-## Manage Doctors
+## 🩺 Manage Doctors
+
+The administrator can add, update, or remove doctor records and manage their details.
 
 ![Manage Doctors](screenshots/manage_doctors.png)
 
 ---
 
-## Manage Departments
+## 🏥 Manage Departments
+
+Departments can be created and managed to organize doctors based on their specialties.
 
 ![Manage Departments](screenshots/manage_departments.png)
 
 ---
 
-## Doctor Availability
+## 📅 Doctor Availability
+
+Administrators configure doctor availability and assign working shifts.
 
 ![Doctor Availability](screenshots/doctor_availability.png)
 
 ---
 
-## Generate Schedule
+## 🗓️ Generate Doctor Schedule
+
+Schedules are generated automatically based on doctor availability and shift preferences.
 
 ![Generate Schedule](screenshots/generate_schedule.png)
 
 ---
 
-## Doctor Schedule
+## 📋 Doctor Schedule
+
+Displays the generated schedules assigned to each doctor.
 
 ![Doctor Schedule](screenshots/doctor_schedule.png)
 
 ---
 
-## Book Appointment
+## 📆 Book Appointment
+
+Patients can select a department, choose a doctor, and book an available appointment slot.
 
 ![Book Appointment](screenshots/book_appointment.png)
 
 ---
 
-## Appointment List
+## 📄 Appointment List
+
+Displays all scheduled appointments with their status and assigned doctors.
 
 ![Appointment List](screenshots/appointment_list.png)
 
 ---
 
-## Leave Request
+## 📝 Leave Request
+
+Doctors can submit leave requests by specifying leave dates and the reason.
 
 ![Leave Request](screenshots/leave_request.png)
 
 ---
 
-## Leave Approval
+## ✅ Leave Approval
+
+Administrators review, approve, or reject leave requests submitted by doctors.
 
 ![Leave Approval](screenshots/leave_approval.png)
 
 ---
 
-## Schedule Regeneration
+## 🔄 Schedule Regeneration
+
+After leave approval, the system regenerates schedules and updates affected appointments automatically.
 
 ![Schedule Regeneration](screenshots/schedule_regeneration.png)
 
 ---
 
-## Reports
+## 📈 Reports & Analytics
+
+Provides reports and visual analytics for appointments, schedules, and hospital operations.
 
 ![Reports](screenshots/reports.png)
-
----
 
 # 🔮 Future Enhancements
 
